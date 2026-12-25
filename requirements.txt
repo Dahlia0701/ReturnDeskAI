@@ -1,0 +1,7 @@
+python-dotenv
+pydantic
+pydantic-settings
+google-genai
+pillow
+pymongo
+pytest
